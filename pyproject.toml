@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apexliqradar-mcp"
+version = "0.2.0"
+description = "MCP client and CLI for ApexLiqRadar 16-chain (75 lending markets, 5.38M+ borrowers) DeFi liquidation intelligence & x402 calldata"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+apexliqradar-mcp = "apexliqradar_mcp.server:main"
+
+[tool.setuptools]
+packages = ["apexliqradar_mcp"]

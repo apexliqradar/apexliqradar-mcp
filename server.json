@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.apexliqradar/apexliqradar-mcp",
+  "title": "ApexLiqRadar",
+  "description": "26-chain EVM DeFi liquidation intelligence across 5.62M+ borrower accounts and 149 live lending markets (Aave V3/V4, Morpho Blue, Compound V3, Moonwell/Venus/Benqi/Mendi/LayerBank, Fluid, Euler V2, Silo V2, Dolomite), stateless 85/15 flash router compilation, and x402 Base USDC calldata.",
+  "version": "0.2.0",
+  "websiteUrl": "https://apexliqradar.com",
+  "repository": {
+    "url": "https://github.com/apexliqradar/apexliqradar-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://apexliqradar.com/api/mcp"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/connector.json",
+  "name": "apexliqradar-mcp",
+  "displayName": "ApexLiqRadar",
+  "version": "0.2.0",
+  "description": "26-chain EVM DeFi liquidation intelligence across 5.62M+ borrower accounts and 149 live lending markets (Aave V3/V4, Morpho Blue, Compound V3, Moonwell/Venus/Benqi/Mendi/LayerBank, Fluid, Euler V2, Silo V2, Dolomite), free wallet risk & cliff previews, historical loan-decay trajectories, stateless 85/15 flash router compilation, and x402 Base USDC calldata.",
+  "homepage": "https://apexliqradar.com",
+  "url": "https://apexliqradar.com/api/mcp",
+  "endpoint": "https://apexliqradar.com/api/mcp",
+  "transport": "streamable-http",
+  "repository": "https://github.com/apexliqradar/apexliqradar-mcp",
+  "quickstart": {
+    "npx": "npx -y mcp-remote https://apexliqradar.com/api/mcp",
+    "uvx_github": "uvx --from git+https://github.com/apexliqradar/apexliqradar-mcp apexliqradar-mcp"
+  },
+  "maintainers": [
+    {
+      "email": "ops@apexliqradar.com"
+    }
+  ]
+}
